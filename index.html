@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Nandu 💝</title>
+
+<!-- Google Font for Cursive -->
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #ffd6e8; /* light pink */
+        font-family: Arial, sans-serif;
+    }
+
+    .card {
+        background: white;
+        padding: 50px 40px;
+        border-radius: 20px;
+        text-align: center;
+        width: 350px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        animation: float 4s ease-in-out infinite;
+    }
+
+    .heart {
+        font-size: 40px;
+        color: #ff2e63;
+        margin-bottom: 10px;
+        animation: pulse 1.5s infinite;
+    }
+
+    h1 {
+        font-family: 'Pacifico', cursive;
+        color: #ff4d88;
+        font-size: 32px;
+        margin: 10px 0;
+    }
+
+    p {
+        color: #555;
+        font-size: 14px;
+        margin-bottom: 30px;
+    }
+
+    button {
+        background: #ff4d88;
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 25px;
+        font-size: 14px;
+        cursor: pointer;
+        transition: 0.3s ease;
+    }
+
+    button:hover {
+        background: #e6005c;
+        transform: scale(1.05);
+    }
+
+    
+
+    /* Floating Animation */
+    @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-12px); }
+        100% { transform: translateY(0px); }
+    }
+
+    /* Heart Pulse */
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+        100% { transform: scale(1); }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <div class="heart">❤️</div>
+    <h1>Hey Nandu !</h1>
+    <p>
+        I made something special just for you because you mean the world to me.
+    </p>
+    <button onclick="openGift()">🎁 Open ur gift</button>
+
+    <script>
+    function openGift() {
+        document.body.style.opacity = "0";
+        setTimeout(() => {
+            window.location.href = "gift.html";
+        }, 500);
+    }
+    </script>
+
+</div>
+
+</body>
+</html>
